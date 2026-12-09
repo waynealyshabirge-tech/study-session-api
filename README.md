@@ -1,1 +1,1 @@
-Study Session API - backen for tracking studcy sessions.
+Study Session API - backend for tracking study sessions.
